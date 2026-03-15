@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="container">
+    <div class="sub-container">
+        <h1>Feedback Form</h1>
+        <p>Fill the below form for further details</p>
+    <form action="">
+        <div class="outer-field">
+            <div class="inner-field">
+                <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="inner-field">
+                <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+            </div>
+            <div class="inner-field">
+                <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="phone(optional)">
+            </div>
+            <div class="inner-field">
+                <i class="fas fa-tag"></i>
+                    <select name="Department" id="Department">
+                    <option value="full stack developer">Full stack developer</option>
+                    <option value="frontend developer">Frontend Developer</option>
+                    <option value="backend developer">Backend developer</option>
+                    <option value="data analyst">Data Analyst</option>
+                    <option value="data engineer"> Data Engineer</option>
+                    <option value="finance analyst">Finanace Analyst</option>
+                    <option value="data scientists">Data Scientists</option>
+                    <option value="ai engineer">AI Engineer</option>
+                    </select>
+            </div>
+        </div> 
+            <div class="message-field">
+                <i class="fas fa-message"></i>
+                     <textarea placeholder="Your Name" required></textarea>
+            </div>
+            <button type="submit">
+            <div class="btn-content">
+                <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+            </div>
+            </button>
+    </form>
+        <div class="contact-field">
+            <div class="info-field">
+                <i class="fas fa-map-marker-alt"></i>
+                    <span>357 street,tamil nadu,india</span>
+            </div>
+            <div class="info-field">
+                <i class="fas fa-envelope"></i>
+                    <span>information@info.com</span>
+            </div>
+            <div class="info-field">
+                <i class="fas fa-phone"></i>
+                    <span>+91 8736592789</span>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
